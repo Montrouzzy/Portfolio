@@ -1,0 +1,41 @@
+[
+  {
+    "id": "teach-say-no", "category": "Веб-система", "title": "Научи говорить НЕТ",
+    "summary": "От анкетирования до рекомендаций: система диагностики рисков виктимного поведения детей для родителей и педагогов.",
+    "role": "Анализ требований · Руководство командой · Разработка",
+    "situation": "Необходимость автоматизации анкетирования родителей и педагогов для выявления рисков виктимного поведения детей.",
+    "task": "Проектирование и разработка веб-системы для регистрации пользователей, проведения диагностики, обработки результатов и предоставления рекомендаций.",
+    "actions": "Участие в формировании функциональных требований, проектировании архитектуры, моделировании процессов, координации работы команды из трёх человек, разработке и тестировании.",
+    "result": "Разработана веб-система с опросом из 30 вопросов, визуализацией результатов на радиальной диаграмме, рекомендациями для родителей и педагогов, административной панелью и экспортом данных в Excel.",
+    "skills": ["Анализ требований", "Управление командой", "Системное моделирование", "Проектирование архитектуры", "Тестирование"],
+    "technologies": ["React", "TypeScript", "ASP.NET Core 8", "Entity Framework Core", "SQLite", "IDEF0", "IDEF3", "DFD"],
+    "plannedTechnologies": [], "repository": "",
+    "screenshots": [
+      { "src": "assets/projects/teach-say-no/mainPage_start.png", "alt": "Главная страница" },
+      { "src": "assets/projects/teach-say-no/registrationPage.png", "alt": "Регистрация" },
+      { "src": "assets/projects/teach-say-no/instructionPage.png", "alt": "Инструкция" },
+      { "src": "assets/projects/teach-say-no/surveyPage.png", "alt": "Опрос" },
+      { "src": "assets/projects/teach-say-no/resultsPage.png", "alt": "Результаты" },
+      { "src": "assets/projects/teach-say-no/adminPage.png", "alt": "Админ-панель" }
+    ]
+  },
+  {
+    "id": "receipt-calculator", "category": "Мобильное приложение", "title": "Калькулятор чека",
+    "summary": "Список покупок с автоматическим расчётом стоимости и поддержкой трёх валют отображения.",
+    "role": "Требования · Интерфейс · Мобильная разработка",
+    "situation": "Необходимость удобного контроля стоимости покупок.",
+    "task": "Разработать мобильное приложение для формирования списка товаров и автоматического расчёта стоимости.",
+    "actions": "Формирование функциональных требований, проектирование интерфейса, реализация добавления и редактирования товаров, расчёта стоимости, выбора валюты и темы оформления.",
+    "result": "Реализован функциональный прототип мобильного приложения с автоматическим расчётом стоимости покупок и поддержкой трёх валют отображения.",
+    "skills": ["Анализ пользовательских потребностей", "Проектирование интерфейсов", "Мобильная разработка", "Управление состоянием приложения"],
+    "technologies": ["Flutter", "Dart", "Android Studio"], "plannedTechnologies": ["SQLite"], "repository": "", "screenshots": [
+      {"src": "assets/projects/receipt-calculator/1_Home_screen.png", "alt": "Главный экран"},
+      {"src": "assets/projects/receipt-calculator/2_Receipt_Screen.png", "alt": "Новый чек"},
+      {"src": "assets/projects/receipt-calculator/3_Add_screen.png", "alt": "Добавление товара"},
+      {"src": "assets/projects/receipt-calculator/4_History_screen.png", "alt": "История чеков"},
+      {"src": "assets/projects/receipt-calculator/5_receipt_in_history.png", "alt": "Сохранённый чек"},
+      {"src": "assets/projects/receipt-calculator/6_Settings_screen.png", "alt": "Настройки в тёмной теме"},
+      {"src": "assets/projects/receipt-calculator/7_Settings_whiteTheme.png", "alt": "Настройки в светлой теме"}
+    ]
+  }
+]

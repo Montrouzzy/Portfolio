@@ -1,0 +1,8 @@
+[
+  { "id": "analysis", "title": "Системный анализ", "items": ["Анализ требований", "Формализация бизнес-правил", "IDEF0, IDEF3, DFD", "Проектирование информационных систем"] },
+  { "id": "development", "title": "Разработка", "items": ["C#", "Java", "Python", "React", "TypeScript", "ASP.NET Core", "Flutter", "Dart"] },
+  { "id": "database", "title": "Базы данных", "items": ["Oracle Database", "SQLite", "SQL", "Entity Framework Core"] },
+  { "id": "management", "title": "Управление проектами", "items": ["Руководство командой", "Распределение задач", "Планирование разработки", "Git и GitHub"] },
+  { "id": "administration", "title": "Администрирование", "items": ["Windows Server", "Active Directory", "DNS и DHCP", "Виртуализация"] },
+  { "id": "soft", "title": "Гибкие навыки", "items": ["Аналитическое мышление", "Командное взаимодействие", "Решение проблем", "Самостоятельное обучение"] }
+]
